@@ -8,8 +8,11 @@ build/
 m5out/
 *.stats
 *.config
+# *.ini and *.json ignored except in conf1/
 *.ini
 *.json
+!conf1/*.ini
+!conf1/*.json
 
 # Checkpoints
 checkpoints/
