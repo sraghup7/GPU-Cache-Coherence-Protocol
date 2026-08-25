@@ -1,0 +1,43 @@
+# gem5 build artifacts
+build/
+*.o
+*.so
+*.a
+
+# Simulation outputs
+m5out/
+*.stats
+*.config
+*.ini
+*.json
+
+# Checkpoints
+checkpoints/
+
+# Logs
+*.log
+*.err
+*.out
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large patch files (optional - keep if needed for submission)
+# *.patch
+
+# Benchmark binaries (if any)
+project4benchmarks/*.exe
+project4benchmarks/*.out
